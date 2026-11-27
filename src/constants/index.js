@@ -28,8 +28,8 @@ export const highlights = [
     color: "bg-lilac",
   },
   {
-    big: "2x hackathon winner",
-    detail: "Won the DUCS and GUTS (BlackRock) hackathons. Also co-organised the 2026 DUCS hackathon.",
+    big: "3x hackathon winner",
+    detail: "Won at DUCS, GUTS (BlackRock) and Hack the Burgh (MLH). Also co-organised the 2026 DUCS hackathon.",
     color: "bg-mint",
   },
   {

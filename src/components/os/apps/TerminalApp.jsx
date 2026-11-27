@@ -43,7 +43,7 @@ const TerminalApp = ({ open, close }) => {
       case "help":
         return help;
       case "whoami":
-        return ["sophina: final-year CS student @ Dundee, ex-Barclays intern, 2x hackathon winner (DUCS + GUTS/BlackRock)."];
+        return ["sophina: final-year CS student @ Dundee, ex-Barclays intern, 3x hackathon winner (DUCS, GUTS/BlackRock, Hack the Burgh/MLH)."];
       case "projects":
         return projects.map((project) => `  ${project.year.padEnd(12)} ${project.name.padEnd(36)} ${project.tags.join(", ")}`);
       case "experience":
