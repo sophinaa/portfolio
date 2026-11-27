@@ -112,8 +112,8 @@ const StickyNote = ({ boundsRef, isTouch }) => {
       <div className='rotate-2'>
         <p className='font-display text-xl font-bold leading-tight'>hiya, I&apos;m Sophina!</p>
         <p className='mt-2 font-term text-xl leading-tight'>
-          {isTouch ? "tap" : "double-click"} the icons to explore. you can drag them (and me) around too. don&apos;t miss
-          the Terminal and the locker ✦
+          {isTouch ? "tap" : "double-click"} the icons to explore. you can drag them (and me) around too. Don&apos;t miss
+          the Terminal!
         </p>
       </div>
     </motion.div>
