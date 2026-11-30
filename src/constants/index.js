@@ -1,4 +1,4 @@
-import { barclays, duis, ducs, addva, standrews } from "../assets";
+import { barclays, duis, ducs, dundee, addva, standrews } from "../assets";
 
 export const navLinks = [
   { id: "about", title: "About" },
@@ -202,6 +202,14 @@ export const projects = [
 ];
 
 export const experiences = [
+  {
+    role: "Teaching Support Staff",
+    org: "University of Dundee",
+    date: "Sep – Nov 2026",
+    line: "Tutored the Mobile App Development module, helping students build apps with React Native.",
+    icon: dundee,
+    kind: "work",
+  },
   {
     role: "Technology Developer Summer Intern",
     org: "Barclays",
